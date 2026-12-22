@@ -13,7 +13,7 @@ concurrency:
 jobs:
   swift-packages:
     name: Wecing Local Packages
-    runs-on: macos-15
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -33,7 +33,7 @@ jobs:
 
   ios-app:
     name: Build & Test Wecing App
-    runs-on: macos-15
+    runs-on: macos-latest
     needs: swift-packages
     steps:
       - name: Checkout
