@@ -6,6 +6,17 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B54C0DB530D9EB2A00F9B427 /* wecingdata in Frameworks */ = {isa = PBXBuildFile; productRef = B54C0DB430D9EB2A00F9B427 /* wecingdata */; };
+		B54C0DBE30DA067E00F9B427 /* Local.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = B54C0DBD30DA067E00F9B427 /* Local.xcconfig */; };
+		B54C0DC230DA0BE200F9B427 /* Local.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = B54C0DC130DA0BE200F9B427 /* Local.xcconfig */; };
+		B5941F7B30D9B36C005E3206 /* wecingdomain in Frameworks */ = {isa = PBXBuildFile; productRef = B5941F7A30D9B36C005E3206 /* wecingdomain */; };
+		B5941F7E30D9B38A005E3206 /* wecingdata in Frameworks */ = {isa = PBXBuildFile; productRef = B5941F7D30D9B38A005E3206 /* wecingdata */; };
+		B5941F8D30D9B928005E3206 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = B5941F8C30D9B928005E3206 /* Kingfisher */; };
+		B5941F9030D9B982005E3206 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = B5941F8F30D9B982005E3206 /* GoogleSignIn */; };
+		B5941F9230D9B982005E3206 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B5941F9130D9B982005E3206 /* GoogleSignInSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B5EEF23D30CEF40100F5B228 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,14 +35,29 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		B54C0DBD30DA067E00F9B427 /* Local.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig; sourceTree = "<group>"; };
+		B54C0DC130DA0BE200F9B427 /* Local.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig; sourceTree = "<group>"; };
 		B5EEF22F30CEF40100F5B228 /* wecing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = wecing.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B5EEF23C30CEF40100F5B228 /* wecingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = wecingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B5EEF24630CEF40100F5B228 /* wecingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = wecingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B5941F9430D9C19F005E3206 /* Exceptions for "wecing" folder in "wecing" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B5EEF22E30CEF40100F5B228 /* wecing */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B5EEF23130CEF40100F5B228 /* wecing */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B5941F9430D9C19F005E3206 /* Exceptions for "wecing" folder in "wecing" target */,
+			);
 			path = wecing;
 			sourceTree = "<group>";
 		};
@@ -51,6 +77,12 @@
 		B5EEF22C30CEF40100F5B228 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				B5941F9230D9B982005E3206 /* GoogleSignInSwift in Frameworks */,
+				B5941F8D30D9B928005E3206 /* Kingfisher in Frameworks */,
+				B5941F9030D9B982005E3206 /* GoogleSignIn in Frameworks */,
+				B54C0DB530D9EB2A00F9B427 /* wecingdata in Frameworks */,
+				B5941F7B30D9B36C005E3206 /* wecingdomain in Frameworks */,
+				B5941F7E30D9B38A005E3206 /* wecingdata in Frameworks */,
 			);
 		};
 		B5EEF23930CEF40100F5B228 /* Frameworks */ = {
@@ -66,12 +98,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B5941F9530D9E74A005E3206 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		B5EEF22630CEF40100F5B228 = {
 			isa = PBXGroup;
 			children = (
 				B5EEF23130CEF40100F5B228 /* wecing */,
 				B5EEF23F30CEF40100F5B228 /* wecingTests */,
 				B5EEF24930CEF40100F5B228 /* wecingUITests */,
+				B5941F9530D9E74A005E3206 /* Frameworks */,
+				B54C0DBD30DA067E00F9B427 /* Local.xcconfig */,
+				B54C0DC130DA0BE200F9B427 /* Local.xcconfig */,
 				B5EEF23030CEF40100F5B228 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +145,14 @@
 				B5EEF23130CEF40100F5B228 /* wecing */,
 			);
 			name = wecing;
+			packageProductDependencies = (
+				B5941F7A30D9B36C005E3206 /* wecingdomain */,
+				B5941F7D30D9B38A005E3206 /* wecingdata */,
+				B5941F8C30D9B928005E3206 /* Kingfisher */,
+				B5941F8F30D9B982005E3206 /* GoogleSignIn */,
+				B5941F9130D9B982005E3206 /* GoogleSignInSwift */,
+				B54C0DB430D9EB2A00F9B427 /* wecingdata */,
+			);
 			productName = wecing;
 			productReference = B5EEF22F30CEF40100F5B228 /* wecing.app */;
 			productType = "com.apple.product-type.application";
@@ -164,6 +214,7 @@
 					};
 					B5EEF23B30CEF40100F5B228 = {
 						CreatedOnToolsVersion = 27.1;
+						LastSwiftMigration = 2710;
 						TestTargetID = B5EEF22E30CEF40100F5B228;
 					};
 					B5EEF24530CEF40100F5B228 = {
@@ -181,6 +232,11 @@
 			);
 			mainGroup = B5EEF22630CEF40100F5B228;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B5941F8B30D9B928005E3206 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				B5941F8E30D9B982005E3206 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				B54C0DB330D9EB2A00F9B427 /* XCLocalSwiftPackageReference "packages/wecingdata" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B5EEF23030CEF40100F5B228 /* Products */;
 			projectDirPath = "";
@@ -197,6 +253,8 @@
 		B5EEF22D30CEF40100F5B228 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				B54C0DBE30DA067E00F9B427 /* Local.xcconfig in Resources */,
+				B54C0DC230DA0BE200F9B427 /* Local.xcconfig in Resources */,
 			);
 		};
 		B5EEF23A30CEF40100F5B228 /* Resources */ = {
@@ -245,6 +303,7 @@
 /* Begin XCBuildConfiguration section */
 		B5EEF24C30CEF40100F5B228 /* Debug configuration for PBXProject "wecing" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B54C0DC130DA0BE200F9B427 /* Local.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -374,6 +433,7 @@
 				DEVELOPMENT_TEAM = VTA7YX2JGG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = wecing/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -406,6 +466,7 @@
 				DEVELOPMENT_TEAM = VTA7YX2JGG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = wecing/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +493,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = VTA7YX2JGG;
@@ -443,6 +505,7 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -454,6 +517,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = VTA7YX2JGG;
@@ -548,6 +612,62 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B54C0DB330D9EB2A00F9B427 /* XCLocalSwiftPackageReference "packages/wecingdata" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = packages/wecingdata;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B5941F8B30D9B928005E3206 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.17.2;
+			};
+		};
+		B5941F8E30D9B982005E3206 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B54C0DB430D9EB2A00F9B427 /* wecingdata */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = wecingdata;
+		};
+		B5941F7A30D9B36C005E3206 /* wecingdomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = wecingdomain;
+		};
+		B5941F7D30D9B38A005E3206 /* wecingdata */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = wecingdata;
+		};
+		B5941F8C30D9B928005E3206 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B5941F8B30D9B928005E3206 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		B5941F8F30D9B982005E3206 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B5941F8E30D9B982005E3206 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		B5941F9130D9B982005E3206 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B5941F8E30D9B982005E3206 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B5EEF22730CEF40100F5B228 /* Project object */;
 	validationLevel = 1;
