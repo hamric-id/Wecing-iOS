@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main, dev]
+  push:
+    branches: [main, dev]
+
+concurrency:
+  group: ios-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  swift-packages:
+    name: Wecing Local Packages
+    runs-on: xcode-27
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Select Xcode
+        run: |
+          if [ "${ACT:-}" != "true" ]; then
+            sudo xcode-select -s /Applications/Xcode.app/Contents/Developer || true
+          fi
+          xcode-select -p
+
+      - name: Test wecingdomain
+        run: swift test --package-path packages/wecingdomain
+
+      - name: Test wecingdata
+        run: swift test --package-path packages/wecingdata
+
+  ios-app:
+    name: Build & Test Wecing App
+    runs-on: xcode-27
+    needs: swift-packages
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Materialize CI Local.xcconfig
+        run: |
+          cat > Local.xcconfig <<'EOF'
+          API_BASE_URL = ${{ secrets.API_BASE_URL }}
+          GID_CLIENT_ID_IOS_IPAD = ${{ secrets.GID_CLIENT_ID_IOS_IPAD }}
+          GID_URL_SCHEME_IOS_IPAD = ${{ secrets.GID_URL_SCHEME_IOS_IPAD }}
+          GID_CLIENT_ID_WEB = ${{ secrets.GID_CLIENT_ID_WEB }}
+          EOF
+
+      - name: Build & Run Unit Tests (Simulator)
+        run: |
+          xcodebuild test \
+            -project wecing.xcodeproj \
+            -scheme wecing \
+            -destination 'platform=iOS Simulator,name=iPhone 18 Pro,OS=latest' \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO
+

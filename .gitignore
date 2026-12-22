@@ -23,4 +23,5 @@ Carthage/Build/
 .DS_Store
 *.env
 *.env.*
-Secrets.plist
+Secrets.plist**/xcuserdata/
+Local.xcconfig

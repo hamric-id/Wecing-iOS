@@ -1,0 +1,4 @@
+API_BASE_URL = hamric.co/api
+GID_CLIENT_ID_IOS_IPAD = 866154515250-f6ofqqotn3f9fcq7s7lo2fn8ptb5662f.apps.googleusercontent.com
+GID_URL_SCHEME_IOS_IPAD = com.googleusercontent.apps.866154515250-f6ofqqotn3f9fcq7s7lo2fn8ptb5662f
+GID_CLIENT_ID_WEB = 866154515250-tko9jfdg245g43i6bdelmn9rbt5pf0b5.apps.googleusercontent.com
