@@ -33,7 +33,7 @@ jobs:
 
   ios-app:
     name: Build & Test Wecing App
-    runs-on: macos-latest
+    runs-on: xcode-27
     needs: swift-packages
     steps:
       - name: Checkout
