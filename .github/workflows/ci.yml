@@ -37,7 +37,7 @@ jobs:
     needs: swift-packages
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Materialize CI Local.xcconfig
         run: |
